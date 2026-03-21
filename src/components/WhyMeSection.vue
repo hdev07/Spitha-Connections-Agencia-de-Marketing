@@ -35,10 +35,10 @@ const cards: Card[] = [
 </script>
 
 <template>
-  <section class="h-screen flex items-center justify-center px-6">
+  <section class="h-dvh flex items-center justify-center px-4 md:px-6">
     <div class="max-w-5xl mx-auto w-full">
       <h2
-        class="fade-in text-3xl md:text-4xl font-bold text-center mb-4"
+        class="fade-in text-2xl md:text-4xl font-bold text-center mb-2 md:mb-4"
         :class="{ visible: active }"
         style="transition-delay: 0.1s"
       >
@@ -46,20 +46,22 @@ const cards: Card[] = [
         <span class="gradient-text">entiendo lo que se quiere lograr.</span>
       </h2>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-6 mt-6 md:mt-14">
         <div
           v-for="(card, i) in cards"
           :key="i"
-          class="fade-in glass-card p-6 hover:border-primary/30 transition-all duration-300 hover:-translate-y-1"
+          class="fade-in glass-card p-3 md:p-6 hover:border-primary/30 transition-all duration-300 hover:-translate-y-1"
           :class="{ visible: active }"
           :style="{ transitionDelay: `${0.2 + i * 0.15}s` }"
         >
           <div
-            class="w-10 h-10 rounded-lg gradient-bg flex items-center justify-center mb-4"
+            class="w-8 h-8 md:w-10 md:h-10 rounded-lg gradient-bg flex items-center justify-center mb-2 md:mb-4"
           >
             <component :is="card.icon" class="w-5 h-5 text-black" />
           </div>
-          <h3 class="text-lg font-semibold text-th-text mb-2">
+          <h3
+            class="text-base md:text-lg font-semibold text-th-text mb-1 md:mb-2"
+          >
             {{ card.title }}
           </h3>
           <p class="text-th-text-subtle text-sm leading-relaxed">
@@ -69,7 +71,7 @@ const cards: Card[] = [
       </div>
 
       <p
-        class="fade-in text-center text-th-text-dim mt-12 text-sm italic"
+        class="fade-in text-center text-th-text-dim mt-6 md:mt-12 text-sm italic"
         :class="{ visible: active }"
         style="transition-delay: 0.9s"
       >

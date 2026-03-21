@@ -28,12 +28,12 @@ const bullets: Bullet[] = [
 </script>
 
 <template>
-  <section class="h-screen flex items-center justify-center px-6 relative">
+  <section class="h-dvh flex items-center justify-center px-4 md:px-6 relative">
     <div class="absolute inset-0 bg-th-bg-alt" />
 
     <div class="relative z-10 max-w-4xl mx-auto w-full">
       <h2
-        class="fade-in text-3xl md:text-4xl font-bold text-center mb-4"
+        class="fade-in text-2xl md:text-4xl font-bold text-center mb-2 md:mb-4"
         :class="{ visible: active }"
         style="transition-delay: 0.1s"
       >
@@ -41,7 +41,7 @@ const bullets: Bullet[] = [
       </h2>
 
       <p
-        class="fade-in text-center text-th-text-subtle mb-12 max-w-lg mx-auto"
+        class="fade-in text-center text-th-text-subtle text-sm md:text-base mb-6 md:mb-12 max-w-lg mx-auto"
         :class="{ visible: active }"
         style="transition-delay: 0.2s"
       >
@@ -49,11 +49,11 @@ const bullets: Bullet[] = [
         funcionan las cosas.
       </p>
 
-      <div class="space-y-4 max-w-xl mx-auto">
+      <div class="space-y-2.5 md:space-y-4 max-w-xl mx-auto">
         <div
           v-for="(item, i) in bullets"
           :key="i"
-          class="fade-in flex items-center gap-4 glass-card p-4 hover:border-secondary/30 transition-all duration-300"
+          class="fade-in flex items-center gap-3 md:gap-4 glass-card p-3 md:p-4 hover:border-secondary/30 transition-all duration-300"
           :class="{ visible: active }"
           :style="{ transitionDelay: `${0.3 + i * 0.12}s` }"
         >
@@ -67,7 +67,7 @@ const bullets: Bullet[] = [
       </div>
 
       <p
-        class="fade-in text-center mt-14 text-lg font-medium"
+        class="fade-in text-center mt-8 md:mt-14 text-base md:text-lg font-medium"
         :class="{ visible: active }"
         style="transition-delay: 1s"
       >

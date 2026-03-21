@@ -72,6 +72,7 @@ body {
   background-color: var(--th-bg);
   color: var(--th-text);
   overflow: hidden;
+  -webkit-text-size-adjust: 100%;
 }
 
 .gradient-text {

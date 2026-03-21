@@ -34,10 +34,10 @@ const steps: Step[] = [
 </script>
 
 <template>
-  <section class="h-screen flex items-center justify-center px-6">
+  <section class="h-dvh flex items-center justify-center px-4 md:px-6">
     <div class="max-w-4xl mx-auto w-full">
       <h2
-        class="fade-in text-3xl md:text-4xl font-bold text-center mb-14"
+        class="fade-in text-2xl md:text-4xl font-bold text-center mb-6 md:mb-14"
         :class="{ visible: active }"
         style="transition-delay: 0.1s"
       >
@@ -51,11 +51,11 @@ const steps: Step[] = [
           class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary/40 via-secondary/40 to-transparent"
         />
 
-        <div class="space-y-12 md:space-y-16">
+        <div class="space-y-6 md:space-y-16">
           <div
             v-for="(step, i) in steps"
             :key="i"
-            class="fade-in relative flex flex-col md:flex-row items-center gap-6"
+            class="fade-in relative flex flex-col md:flex-row items-center gap-3 md:gap-6"
             :class="[
               i % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse',
               { visible: active },
@@ -68,7 +68,7 @@ const steps: Step[] = [
               :class="i % 2 !== 0 && 'md:text-left'"
             >
               <div
-                class="glass-card p-6 hover:border-primary/30 transition-all duration-300 hover:-translate-y-1"
+                class="glass-card p-4 md:p-6 hover:border-primary/30 transition-all duration-300 hover:-translate-y-1"
               >
                 <span
                   class="text-xs uppercase tracking-widest text-primary font-medium"
@@ -83,7 +83,7 @@ const steps: Step[] = [
 
             <!-- Center icon -->
             <div
-              class="w-12 h-12 rounded-full gradient-bg flex items-center justify-center shrink-0 glow z-10"
+              class="w-10 h-10 md:w-12 md:h-12 rounded-full gradient-bg flex items-center justify-center shrink-0 glow z-10"
             >
               <component :is="step.icon" class="w-5 h-5 text-black" />
             </div>
@@ -95,7 +95,7 @@ const steps: Step[] = [
       </div>
 
       <p
-        class="fade-in text-center text-th-text-dim mt-14 text-sm italic"
+        class="fade-in text-center text-th-text-dim mt-6 md:mt-14 text-sm italic"
         :class="{ visible: active }"
         style="transition-delay: 1s"
       >

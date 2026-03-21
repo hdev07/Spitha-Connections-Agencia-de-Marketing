@@ -6,7 +6,7 @@ defineProps<{ active: boolean }>();
 
 <template>
   <section
-    class="h-screen flex flex-col items-center justify-center px-6 text-center relative overflow-hidden"
+    class="h-dvh flex flex-col items-center justify-center px-4 md:px-6 text-center relative overflow-hidden"
   >
     <!-- Background glow -->
     <div
@@ -15,7 +15,7 @@ defineProps<{ active: boolean }>();
 
     <div class="relative z-10 max-w-3xl">
       <div
-        class="fade-in flex items-center justify-center gap-2 mb-6"
+        class="fade-in flex items-center justify-center gap-2 mb-4 md:mb-6"
         :class="{ visible: active }"
         style="transition-delay: 0.1s"
       >
@@ -27,7 +27,7 @@ defineProps<{ active: boolean }>();
       </div>
 
       <h1
-        class="fade-in text-4xl md:text-6xl font-bold leading-tight mb-6"
+        class="fade-in text-3xl md:text-6xl font-bold leading-tight mb-4 md:mb-6"
         :class="{ visible: active }"
         style="transition-delay: 0.2s"
       >
@@ -36,7 +36,7 @@ defineProps<{ active: boolean }>();
       </h1>
 
       <p
-        class="fade-in text-lg md:text-xl text-th-text-muted mb-4 max-w-2xl mx-auto"
+        class="fade-in text-base md:text-xl text-th-text-muted mb-3 md:mb-4 max-w-2xl mx-auto"
         :class="{ visible: active }"
         style="transition-delay: 0.4s"
       >
@@ -46,7 +46,7 @@ defineProps<{ active: boolean }>();
       </p>
 
       <p
-        class="fade-in text-sm text-th-text-faint mb-10 italic"
+        class="fade-in text-sm text-th-text-faint mb-6 md:mb-10 italic"
         :class="{ visible: active }"
         style="transition-delay: 0.6s"
       >
@@ -63,7 +63,7 @@ defineProps<{ active: boolean }>();
       </div>
 
       <p
-        class="fade-in text-sm text-th-text-faint mb-10 italic"
+        class="fade-in text-sm text-th-text-faint mb-6 md:mb-10 italic"
         :class="{ visible: active }"
         style="transition-delay: 1s"
       >

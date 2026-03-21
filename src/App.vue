@@ -22,11 +22,11 @@ const { isDark, toggleTheme } = useTheme();
 </script>
 
 <template>
-  <div class="h-screen overflow-hidden relative bg-th-bg">
+  <div class="h-dvh overflow-hidden relative bg-th-bg">
     <!-- Slide container -->
     <div
       class="transition-transform duration-700 ease-in-out will-change-transform"
-      :style="{ transform: `translateY(-${currentSlide * 100}vh)` }"
+      :style="{ transform: `translateY(-${currentSlide * 100}dvh)` }"
     >
       <HeroSection :active="currentSlide === 0" />
       <WhyMeSection :active="currentSlide === 1" />
@@ -48,13 +48,13 @@ const { isDark, toggleTheme } = useTheme();
 
     <!-- Slide indicator dots -->
     <div
-      class="fixed right-6 top-1/2 -translate-y-1/2 flex flex-col gap-3 z-50"
+      class="fixed right-3 md:right-6 top-1/2 -translate-y-1/2 flex flex-col gap-2 md:gap-3 z-50"
     >
       <button
         v-for="(slide, i) in slides"
         :key="slide"
         @click="goToSlide(i)"
-        class="w-2.5 h-2.5 rounded-full transition-all duration-500 cursor-pointer"
+        class="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full transition-all duration-500 cursor-pointer"
         :class="
           currentSlide === i
             ? 'gradient-bg glow scale-125'
@@ -66,7 +66,7 @@ const { isDark, toggleTheme } = useTheme();
 
     <!-- Navigation hint -->
     <div
-      class="fixed bottom-6 left-1/2 -translate-x-1/2 text-sm text-th-text-faint z-50 flex items-center gap-2 transition-opacity duration-700"
+      class="fixed bottom-6 left-1/2 -translate-x-1/2 text-sm text-th-text-faint z-50 hidden sm:flex items-center gap-2 transition-opacity duration-700"
       :class="
         currentSlide === 0 ? 'opacity-100' : 'opacity-0 pointer-events-none'
       "
@@ -85,7 +85,7 @@ const { isDark, toggleTheme } = useTheme();
 
     <!-- Slide counter -->
     <div
-      class="fixed bottom-6 right-6 text-xs text-th-text-ghost z-50 font-mono"
+      class="fixed bottom-3 right-3 md:bottom-6 md:right-6 text-[10px] md:text-xs text-th-text-ghost z-50 font-mono"
     >
       {{ String(currentSlide + 1).padStart(2, "0") }} /
       {{ String(slides.length).padStart(2, "0") }}

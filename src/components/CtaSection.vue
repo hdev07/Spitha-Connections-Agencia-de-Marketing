@@ -6,7 +6,7 @@ defineProps<{ active: boolean }>();
 
 <template>
   <section
-    class="h-screen flex items-center justify-center px-6 text-center relative overflow-hidden"
+    class="h-dvh flex items-center justify-center px-4 md:px-6 text-center relative overflow-hidden"
   >
     <!-- Background glow -->
     <div
@@ -19,11 +19,13 @@ defineProps<{ active: boolean }>();
         :class="{ visible: active }"
         style="transition-delay: 0.1s"
       >
-        <Rocket class="w-10 h-10 text-primary mx-auto mb-6" />
+        <Rocket
+          class="w-8 h-8 md:w-10 md:h-10 text-primary mx-auto mb-4 md:mb-6"
+        />
       </div>
 
       <h2
-        class="fade-in text-3xl md:text-5xl font-bold leading-tight mb-4"
+        class="fade-in text-2xl md:text-5xl font-bold leading-tight mb-3 md:mb-4"
         :class="{ visible: active }"
         style="transition-delay: 0.25s"
       >
@@ -35,7 +37,7 @@ defineProps<{ active: boolean }>();
       </h2>
 
       <p
-        class="fade-in text-th-text-dim mb-10 text-lg"
+        class="fade-in text-th-text-dim mb-6 md:mb-10 text-base md:text-lg"
         :class="{ visible: active }"
         style="transition-delay: 0.5s"
       >
@@ -44,7 +46,7 @@ defineProps<{ active: boolean }>();
 
       <a
         href="mailto:hcruz0716@gmail.com"
-        class="fade-in inline-flex items-center gap-2 gradient-bg text-black font-semibold px-10 py-4 rounded-xl glow hover:scale-105 transition-transform duration-300 text-lg"
+        class="fade-in inline-flex items-center gap-2 gradient-bg text-black font-semibold px-8 py-3 md:px-10 md:py-4 rounded-xl glow hover:scale-105 transition-transform duration-300 text-base md:text-lg"
         :class="{ visible: active }"
         style="transition-delay: 0.7s"
       >

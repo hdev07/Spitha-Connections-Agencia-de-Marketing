@@ -18,12 +18,12 @@ const benefits: Benefit[] = [
 </script>
 
 <template>
-  <section class="h-screen flex items-center justify-center px-6 relative">
+  <section class="h-dvh flex items-center justify-center px-4 md:px-6 relative">
     <div class="absolute inset-0 bg-th-bg-alt" />
 
     <div class="relative z-10 max-w-4xl mx-auto w-full">
       <h2
-        class="fade-in text-3xl md:text-4xl font-bold text-center mb-4"
+        class="fade-in text-2xl md:text-4xl font-bold text-center mb-2 md:mb-4"
         :class="{ visible: active }"
         style="transition-delay: 0.1s"
       >
@@ -32,7 +32,7 @@ const benefits: Benefit[] = [
       </h2>
 
       <p
-        class="fade-in text-center text-th-text-subtle mb-12 max-w-lg mx-auto"
+        class="fade-in text-center text-th-text-subtle text-sm md:text-base mb-6 md:mb-12 max-w-lg mx-auto"
         :class="{ visible: active }"
         style="transition-delay: 0.2s"
       >
@@ -42,16 +42,16 @@ const benefits: Benefit[] = [
 
       <!-- Main proposal card -->
       <div
-        class="scale-up glass-card p-8 mb-10 border-primary/20 text-center"
+        class="scale-up glass-card p-5 md:p-8 mb-6 md:mb-10 border-primary/20 text-center"
         :class="{ visible: active }"
         style="transition-delay: 0.35s"
       >
         <div
-          class="w-14 h-14 rounded-2xl gradient-bg flex items-center justify-center mx-auto mb-5 glow"
+          class="w-10 h-10 md:w-14 md:h-14 rounded-xl md:rounded-2xl gradient-bg flex items-center justify-center mx-auto mb-3 md:mb-5 glow"
         >
-          <Workflow class="w-7 h-7 text-black" />
+          <Workflow class="w-5 h-5 md:w-7 md:h-7 text-black" />
         </div>
-        <h3 class="text-xl font-bold text-th-text mb-2">Propuesta</h3>
+        <h3 class="text-lg font-bold text-th-text mb-1 md:mb-2">Propuesta</h3>
         <p class="text-th-text-muted leading-relaxed">
           Crear una base reutilizable de componentes y lógica compartida
           <span class="text-primary">(frontend + backend)</span>
@@ -59,11 +59,11 @@ const benefits: Benefit[] = [
       </div>
 
       <!-- Benefits grid -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-4">
         <div
           v-for="(b, i) in benefits"
           :key="i"
-          class="fade-in flex items-center gap-3 glass-card p-4 hover:border-secondary/30 transition-all duration-300"
+          class="fade-in flex items-center gap-3 glass-card p-3 md:p-4 hover:border-secondary/30 transition-all duration-300"
           :class="{ visible: active }"
           :style="{ transitionDelay: `${0.5 + i * 0.12}s` }"
         >
@@ -73,7 +73,7 @@ const benefits: Benefit[] = [
       </div>
 
       <p
-        class="fade-in text-center mt-8 text-lg font-medium"
+        class="fade-in text-center mt-5 md:mt-8 text-base md:text-lg font-medium"
         :class="{ visible: active }"
         style="transition-delay: 1s"
       >
